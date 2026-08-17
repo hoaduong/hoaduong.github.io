@@ -26,12 +26,16 @@ The selected language is stored in `localStorage`; on first visit the browser la
 
 ## Deploy
 
-Repository: `mittohoa.github.io`
+Repository: `hoaduong/hoaduong.github.io`
 
-GitHub Pages URL: `https://mittohoa.github.io/`
+GitHub Pages URL: `https://hoaduong.github.io/`
 
 Upload the contents of this folder to the repository root, then enable GitHub Pages from the `main` branch.
 
 ## Important
 
 Policy pages are templates and must be reviewed per application. Privacy, Data Safety, permissions, SDK disclosures and account deletion must match the actual implementation of each app.
+
+
+## GitHub Pages
+This is a **User Site** repository. The repository name must be exactly `hoaduong.github.io`.
